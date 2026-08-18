@@ -1,0 +1,2298 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>For Bella ❤️</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+
+<style>
+
+/* =====================================================
+   GENERAL
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Cairo", Arial, sans-serif;
+
+    background: #fffaf7;
+
+    color: #806d72;
+
+    overflow-x: hidden;
+}
+
+body::before {
+
+    content: "";
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: -2;
+
+    background:
+
+        radial-gradient(
+            circle at 10% 10%,
+            #f5c9d8,
+            transparent 25%
+        ),
+
+        radial-gradient(
+            circle at 90% 20%,
+            #cfeef5,
+            transparent 25%
+        ),
+
+        radial-gradient(
+            circle at 15% 80%,
+            #d9cbed,
+            transparent 25%
+        ),
+
+        radial-gradient(
+            circle at 90% 85%,
+            #f5e6a8,
+            transparent 25%
+        );
+
+    opacity: .55;
+}
+
+
+/* =====================================================
+   FLOATING HEARTS
+===================================================== */
+
+.hearts {
+    position: fixed;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    overflow: hidden;
+
+    z-index: 0;
+}
+
+.hearts span {
+
+    position: absolute;
+
+    font-size: 23px;
+
+    opacity: .4;
+
+    animation: floating 7s ease-in-out infinite;
+}
+
+.hearts span:nth-child(1) {
+    left: 8%;
+    top: 15%;
+}
+
+.hearts span:nth-child(2) {
+    right: 7%;
+    top: 25%;
+}
+
+.hearts span:nth-child(3) {
+    left: 5%;
+    top: 45%;
+}
+
+.hearts span:nth-child(4) {
+    right: 8%;
+    top: 65%;
+}
+
+.hearts span:nth-child(5) {
+    left: 12%;
+    top: 80%;
+}
+
+.hearts span:nth-child(6) {
+    right: 15%;
+    top: 85%;
+}
+
+.hearts span:nth-child(7) {
+    right: 18%;
+    top: 40%;
+}
+
+.hearts span:nth-child(8) {
+    left: 20%;
+    top: 60%;
+}
+
+@keyframes floating {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+
+/* =====================================================
+   PASSWORD PAGE
+===================================================== */
+
+#passwordPage {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 25px 15px;
+
+    position: relative;
+
+    z-index: 10;
+}
+
+.password-card {
+
+    width: min(430px, 100%);
+
+    padding: 30px 22px;
+
+    text-align: center;
+
+    background: rgba(255,255,255,.78);
+
+    border: 1px solid rgba(255,255,255,.9);
+
+    border-radius: 30px;
+
+    box-shadow:
+        0 20px 60px
+        rgba(150,90,100,.18);
+
+    backdrop-filter: blur(15px);
+
+    animation: boxAppear 1s ease;
+}
+
+@keyframes boxAppear {
+
+    from {
+        opacity: 0;
+        transform:
+            translateY(35px)
+            scale(.96);
+    }
+
+    to {
+        opacity: 1;
+        transform:
+            translateY(0)
+            scale(1);
+    }
+}
+
+.password-heart {
+
+    font-size: 45px;
+
+    animation: heartBeat 1.5s infinite;
+}
+
+@keyframes heartBeat {
+
+    0%,100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.18);
+    }
+}
+
+.password-card h1 {
+
+    margin: 8px 0 10px;
+
+    color: #b85c70;
+
+    font-size: 34px;
+}
+
+.password-text {
+
+    color: #777;
+
+    line-height: 1.9;
+
+    font-size: 14px;
+
+    margin-bottom: 15px;
+}
+
+
+/* =====================================================
+   BIRTHDAY COUNTDOWN - PASSWORD
+===================================================== */
+
+.password-birthday {
+
+    margin-top: 25px;
+
+    padding: 18px 10px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff4f7,
+            #ffe5ec
+        );
+
+    border-radius: 22px;
+
+    box-shadow:
+        0 10px 25px
+        rgba(180,100,120,.10);
+}
+
+.password-birthday-title {
+
+    color: #b85c70;
+
+    font-size: 17px;
+
+    font-weight: 700;
+}
+
+.password-birthday-date {
+
+    margin-top: 4px;
+
+    color: #888;
+
+    font-size: 12px;
+}
+
+.password-birthday-counter {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 6px;
+
+    margin-top: 14px;
+}
+
+.password-birthday-box {
+
+    background: white;
+
+    border-radius: 14px;
+
+    padding: 9px 3px;
+
+    box-shadow:
+        0 5px 15px
+        rgba(180,100,120,.08);
+}
+
+.password-birthday-box strong {
+
+    display: block;
+
+    font-size: 20px;
+
+    color: #b85c70;
+}
+
+.password-birthday-box span {
+
+    font-size: 9px;
+
+    color: #777;
+}
+
+#passwordBirthdayFinished {
+
+    display: none;
+
+    margin-top: 10px;
+
+    color: #b85c70;
+
+    font-weight: bold;
+}
+
+
+/* =====================================================
+   PASSWORD INPUT
+===================================================== */
+
+.password-card label {
+
+    display: block;
+
+    margin-top: 22px;
+
+    margin-bottom: 8px;
+
+    color: #555;
+
+    font-weight: 700;
+}
+
+.password-input {
+
+    width: 100%;
+
+    padding: 14px;
+
+    border: 2px solid #f0cbd2;
+
+    border-radius: 15px;
+
+    outline: none;
+
+    text-align: center;
+
+    font-size: 20px;
+
+    background: rgba(255,255,255,.85);
+
+    transition: .3s;
+}
+
+.password-input:focus {
+
+    border-color: #c46678;
+
+    box-shadow:
+        0 0 15px
+        rgba(196,102,120,.18);
+}
+
+.password-button {
+
+    width: 100%;
+
+    margin-top: 14px;
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 15px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #d98291,
+            #bd6172
+        );
+
+    color: white;
+
+    font-family: inherit;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.password-button:hover {
+
+    transform: translateY(-2px);
+}
+
+#passwordMessage {
+
+    min-height: 25px;
+
+    margin-top: 10px;
+
+    font-weight: bold;
+}
+
+
+/* =====================================================
+   MAIN PAGE
+===================================================== */
+
+#mainPage {
+
+    display: none;
+
+    position: relative;
+
+    z-index: 2;
+}
+
+main {
+
+    width: 100%;
+}
+
+
+/* =====================================================
+   INTRO
+===================================================== */
+
+.intro {
+
+    min-height: 100vh;
+
+    max-width: 700px;
+
+    margin: auto;
+
+    padding:
+        80px 20px
+        60px;
+
+    text-align: center;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+}
+
+.small-title {
+
+    font-size: 38px;
+}
+
+.intro h1 {
+
+    margin-top: 8px;
+
+    font-size: 40px;
+
+    color: #684f5a;
+}
+
+
+/* =====================================================
+   START CARD
+===================================================== */
+
+.start-card {
+
+    margin-top: 30px;
+
+    padding: 30px 18px;
+
+    border-radius: 28px;
+
+    background:
+        rgba(255,255,255,.72);
+
+    border:
+        1px solid
+        rgba(255,255,255,.9);
+
+    box-shadow:
+        0 20px 50px
+        rgba(110,80,90,.12);
+
+    backdrop-filter: blur(10px);
+}
+
+.date-title {
+
+    font-size: 16px;
+
+    color: #b18797;
+
+    font-weight: 600;
+}
+
+
+/* =====================================================
+   LOVE COUNTER
+===================================================== */
+
+.counter {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4,1fr);
+
+    gap: 8px;
+
+    margin-top: 25px;
+}
+
+.counter-box {
+
+    padding: 13px 4px;
+
+    border-radius: 15px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #fff,
+            #f5c9d8
+        );
+}
+
+.counter-box strong {
+
+    display: block;
+
+    font-size: 25px;
+
+    color: #9d7080;
+}
+
+.counter-box span {
+
+    font-size: 10px;
+
+    color: #684f5a;
+}
+
+.under-counter {
+
+    margin-top: 22px;
+
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   LOVE MESSAGE
+===================================================== */
+
+.love-message {
+
+    margin-top: 28px;
+
+    padding: 17px;
+
+    border-radius: 20px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #fffaf7,
+            #f5c9d8,
+            #fffaf7
+        );
+
+    color: #684f5a;
+
+    font-weight: 600;
+
+    animation: messagePulse 3s infinite;
+}
+
+@keyframes messagePulse {
+
+    0%,100% {
+        box-shadow:
+            0 0 0
+            rgba(245,201,216,0);
+    }
+
+    50% {
+        box-shadow:
+            0 8px 30px
+            rgba(245,201,216,.3);
+    }
+}
+
+
+/* =====================================================
+   SECTIONS
+===================================================== */
+
+section:not(.intro) {
+
+    max-width: 700px;
+
+    margin: auto;
+
+    padding:
+        70px 20px;
+}
+
+section h2 {
+
+    text-align: center;
+
+    color: #684f5a;
+
+    font-size: 30px;
+}
+
+section > p {
+
+    text-align: center;
+
+    margin-top: 8px;
+
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   MUSIC
+===================================================== */
+
+.music-section {
+
+    text-align: center;
+}
+
+.music-card {
+
+    width: min(90%,500px);
+
+    margin: 30px auto;
+
+    padding: 25px;
+
+    border-radius: 28px;
+
+    background:
+        rgba(255,255,255,.72);
+
+    box-shadow:
+        0 15px 40px
+        rgba(100,70,80,.1);
+
+    backdrop-filter: blur(10px);
+
+    transition: .4s;
+}
+
+.music-card:hover {
+
+    transform: translateY(-5px);
+}
+
+.music-cover {
+
+    width: 90px;
+
+    height: 90px;
+
+    margin: auto;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 22px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f8dce8,
+            #ddd8f5,
+            #d9edf5
+        );
+
+    font-size: 42px;
+
+    animation:
+        musicFloat 3s infinite ease-in-out;
+}
+
+@keyframes musicFloat {
+
+    0%,100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+}
+
+.music-card h3 {
+
+    margin-top: 18px;
+
+    color: #684f5a;
+
+    font-size: 23px;
+}
+
+.music-card p {
+
+    font-size: 13px;
+
+    opacity: .65;
+
+    margin-top: 5px;
+}
+
+.music-card audio {
+
+    width: 100%;
+
+    margin-top: 18px;
+}
+
+
+/* =====================================================
+   PHOTOS
+===================================================== */
+
+.memories {
+
+    text-align: center;
+}
+
+.photo-card {
+
+    width: 100%;
+
+    margin: 28px auto;
+
+    padding: 10px;
+
+    border-radius: 25px;
+
+    background:
+        rgba(255,255,255,.75);
+
+    box-shadow:
+        0 15px 40px
+        rgba(100,70,80,.1);
+
+    transition: .4s;
+}
+
+.photo-card:hover {
+
+    transform:
+        translateY(-6px);
+}
+
+
+/* الصور صغيرة */
+
+.photo-card img {
+
+    width: 60%;
+
+    max-width: 320px;
+
+    height: auto;
+
+    max-height: 400px;
+
+    object-fit: contain;
+
+    display: block;
+
+    margin: auto;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 8px 20px
+        rgba(120,80,90,.12);
+}
+
+.photo-text {
+
+    padding: 14px 10px;
+
+    text-align: center;
+
+    color: #684f5a;
+
+    line-height: 1.9;
+
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   VIDEO
+===================================================== */
+
+.video-section {
+
+    text-align: center;
+}
+
+.video-card {
+
+    margin-top: 28px;
+
+    padding: 8px;
+
+    border-radius: 25px;
+
+    background: white;
+
+    box-shadow:
+        0 15px 40px
+        rgba(100,70,80,.1);
+}
+
+.video-card video {
+
+    width: 100%;
+
+    display: block;
+
+    border-radius: 18px;
+}
+
+
+/* =====================================================
+   LETTER
+===================================================== */
+
+.letter {
+
+    max-width: none !important;
+
+    background:
+        linear-gradient(
+            135deg,
+            #cfeef5,
+            #fffaf7,
+            #f5c9d8
+        );
+}
+
+.letter-card {
+
+    max-width: 650px;
+
+    margin: auto;
+
+    padding: 40px 25px;
+
+    border-radius: 30px;
+
+    background:
+        rgba(255,255,255,.72);
+
+    text-align: center;
+
+    box-shadow:
+        0 20px 50px
+        rgba(100,70,80,.1);
+}
+
+.letter-heart {
+
+    font-size: 48px;
+}
+
+.letter-card h2 {
+
+    margin-top: 10px;
+}
+
+.letter-card p {
+
+    margin-top: 20px;
+
+    line-height: 2;
+
+    font-size: 14px;
+}
+
+.signature {
+
+    color: #a56e84;
+
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   BIRTHDAY
+===================================================== */
+
+.birthday {
+
+    max-width: none !important;
+
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    background:
+
+        radial-gradient(
+            circle at 20% 20%,
+            #cfeef5,
+            transparent 30%
+        ),
+
+        radial-gradient(
+            circle at 80% 20%,
+            #f5c9d8,
+            transparent 30%
+        ),
+
+        radial-gradient(
+            circle at 20% 80%,
+            #d9cbed,
+            transparent 30%
+        ),
+
+        radial-gradient(
+            circle at 80% 80%,
+            #f5e6a8,
+            transparent 30%
+        );
+}
+
+.birthday-content {
+
+    width: min(650px, 100%);
+
+    padding: 40px 20px;
+
+    border-radius: 35px;
+
+    background:
+        rgba(255,255,255,.65);
+
+    box-shadow:
+        0 20px 50px
+        rgba(100,70,80,.12);
+
+    backdrop-filter: blur(10px);
+}
+
+.cake {
+
+    font-size: 70px;
+
+    animation:
+        cakeFloat 3s infinite ease-in-out;
+}
+
+@keyframes cakeFloat {
+
+    0%,100% {
+        transform:
+            translateY(0)
+            rotate(-2deg);
+    }
+
+    50% {
+        transform:
+            translateY(-10px)
+            rotate(2deg);
+    }
+}
+
+.birthday h2 {
+
+    margin-top: 18px;
+
+    font-size:
+        clamp(
+            32px,
+            8vw,
+            55px
+        );
+
+    color: #684f5a;
+}
+
+.birthday-line {
+
+    width: 100px;
+
+    height: 2px;
+
+    margin: 22px auto;
+
+    background:
+        linear-gradient(
+            90deg,
+            #cfeef5,
+            #f5c9d8,
+            #d9cbed
+        );
+}
+
+.birthday-message {
+
+    margin-top: 20px !important;
+
+    line-height: 2;
+
+    font-size: 15px !important;
+}
+
+.colors {
+
+    margin-top: 25px;
+
+    font-size: 22px;
+
+    letter-spacing: 4px;
+}
+
+
+/* =====================================================
+   FINAL BIRTHDAY COUNTDOWN
+===================================================== */
+
+.final-countdown {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4,1fr);
+
+    gap: 8px;
+
+    max-width: 500px;
+
+    margin: 25px auto;
+}
+
+.final-time-box {
+
+    background:
+        rgba(255,255,255,.8);
+
+    border-radius: 15px;
+
+    padding: 12px 4px;
+}
+
+.final-time-box strong {
+
+    display: block;
+
+    font-size: 24px;
+
+    color: #a45d72;
+}
+
+.final-time-box span {
+
+    font-size: 10px;
+
+    color: #777;
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 500px) {
+
+    .password-card {
+
+        padding: 25px 17px;
+    }
+
+    .password-card h1 {
+
+        font-size: 30px;
+    }
+
+    .password-birthday-counter {
+
+        gap: 4px;
+    }
+
+    .password-birthday-box strong {
+
+        font-size: 18px;
+    }
+
+    .password-birthday-box span {
+
+        font-size: 8px;
+    }
+
+    .intro {
+
+        padding-top: 60px;
+    }
+
+    .intro h1 {
+
+        font-size: 36px;
+    }
+
+    .counter {
+
+        gap: 5px;
+    }
+
+    .counter-box {
+
+        padding: 11px 3px;
+    }
+
+    .counter-box strong {
+
+        font-size: 21px;
+    }
+
+    .counter-box span {
+
+        font-size: 9px;
+    }
+
+    section h2 {
+
+        font-size: 27px;
+    }
+
+    /* تصغير الصور أكثر على الموبايل */
+
+    .photo-card img {
+
+        width: 58%;
+
+        max-width: 250px;
+    }
+
+    .birthday-content {
+
+        padding:
+            35px 15px;
+    }
+
+    .final-countdown {
+
+        gap: 5px;
+    }
+
+    .final-time-box strong {
+
+        font-size: 20px;
+    }
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     HEARTS
+===================================================== -->
+
+<div class="hearts">
+
+    <span>🤎</span>
+    <span>🩷</span>
+    <span>💜</span>
+    <span>🤎</span>
+    <span>🩵</span>
+    <span>💛</span>
+    <span>🩷</span>
+    <span>🤎</span>
+
+</div>
+
+
+<!-- =====================================================
+     PASSWORD PAGE
+===================================================== -->
+
+<div id="passwordPage">
+
+    <div class="password-card">
+
+        <div class="password-heart">
+            ❤️
+        </div>
+
+        <h1>
+           نور عيني بيلا🩷
+        </h1>
+
+        <p class="password-text">
+
+            في حاجة صغيرة مستنياكي هنا... 🥹
+
+            <br>
+
+            بس مش هتدخلي كده بسهولة عرفاني رخم خمني باسورد يلا❤️
+
+        </p>
+
+
+        <!-- BIRTHDAY COUNTDOWN -->
+
+        <div class="password-birthday">
+
+            <div class="password-birthday-title">
+
+                🎂 فاضل على عيد ميلاد بلبوله❤️
+
+            </div>
+
+            <div class="password-birthday-date">
+
+                09 • 09 • 2026
+
+            </div>
+
+
+            <div
+                class="password-birthday-counter"
+                id="passwordBirthdayCounter">
+
+                <div class="password-birthday-box">
+
+                    <strong id="passwordBirthdayDays">
+                        00
+                    </strong>
+
+                    <span>
+                        يوم
+                    </span>
+
+                </div>
+
+
+                <div class="password-birthday-box">
+
+                    <strong id="passwordBirthdayHours">
+                        00
+                    </strong>
+
+                    <span>
+                        ساعة
+                    </span>
+
+                </div>
+
+
+                <div class="password-birthday-box">
+
+                    <strong id="passwordBirthdayMinutes">
+                        00
+                    </strong>
+
+                    <span>
+                        دقيقة
+                    </span>
+
+                </div>
+
+
+                <div class="password-birthday-box">
+
+                    <strong id="passwordBirthdaySeconds">
+                        00
+                    </strong>
+
+                    <span>
+                        ثانية
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div id="passwordBirthdayFinished">
+
+                🎂 كل سنة وإنتي طيبة يا Bella ❤️
+
+            </div>
+
+        </div>
+
+
+        <!-- PASSWORD -->
+
+        <label>
+
+            🔐 اكتبي الباسورد
+
+        </label>
+
+        <input
+            id="passwordInput"
+            class="password-input"
+            type="password"
+            placeholder="••••"
+            maxlength="5"
+        >
+
+
+        <button
+            class="password-button"
+            onclick="checkPassword()">
+
+            افتحي المفاجأة ❤️
+
+        </button>
+
+
+        <div id="passwordMessage"></div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     MAIN PAGE
+===================================================== -->
+
+<div id="mainPage">
+
+<main>
+
+
+<!-- =====================================================
+     INTRO
+===================================================== -->
+
+<section class="intro">
+
+    <p class="small-title">
+        💞
+    </p>
+
+    <h1>
+        بدايتنا
+    </h1>
+
+
+    <div class="start-card">
+
+        <p class="date-title">
+
+            💞 سوا من 20-3-2026 💞
+
+        </p>
+
+
+        <div class="counter">
+
+            <div class="counter-box">
+
+                <strong id="loveDays">
+                    000
+                </strong>
+
+                <span>
+                    يوم
+                </span>
+
+            </div>
+
+
+            <div class="counter-box">
+
+                <strong id="loveHours">
+                    00
+                </strong>
+
+                <span>
+                    ساعة
+                </span>
+
+            </div>
+
+
+            <div class="counter-box">
+
+                <strong id="loveMinutes">
+                    00
+                </strong>
+
+                <span>
+                    دقيقة
+                </span>
+
+            </div>
+
+
+            <div class="counter-box">
+
+                <strong id="loveSeconds">
+                    00
+                </strong>
+
+                <span>
+                    ثانية
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <p class="under-counter">
+
+            ❤️ كل ثانية بتعدي وإنتي في قلبي
+
+        </p>
+
+    </div>
+
+
+    <div class="love-message">
+
+        ❤️ أغلى ما ليا ونور عنيا انتي يا بيلا
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     MUSIC
+===================================================== -->
+
+<section class="music-section">
+
+    <h2>
+        شغلي الأغنية دي ليكي وانتي بتتفرجي ❤️🎵
+    </h2>
+
+    <p>
+
+        سألتك أكتر أغنية بتحبيها،
+        حطيت أنا بقا أكتر أغنية
+        بحس إنها تشبهنا ❤️
+
+    </p>
+
+
+    <div class="music-card">
+
+        <div class="music-cover">
+            🎵
+        </div>
+
+        <h3>
+            أغنيتنا ❤️
+        </h3>
+
+        <p>
+            BELLA
+        </p>
+
+        <p>
+            بحبك يا نور عيني
+        </p>
+
+
+        <audio controls>
+
+            <source
+                src="music/song.wav"
+                type="audio/wav">
+
+            المتصفح لا يدعم تشغيل الصوت.
+
+        </audio>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     MEMORIES
+===================================================== -->
+
+<section class="memories">
+
+    <h2>
+        📸 ذكرياتنا
+    </h2>
+
+    <p>
+        كل صورة هنا وراها حكاية.
+    </p>
+
+
+    <div class="photo-card">
+
+        <img
+            src="images/bella1.jpg"
+            alt="Bella">
+
+        <div class="photo-text">
+
+            فكرا اسكرين دي كانت أول مكالمة
+            فيديو بينا وقولتي ممكن أخد
+            اسكرين عشان بحب ذكريات ❤️
+
+        </div>
+
+    </div>
+
+
+    <div class="photo-card">
+
+        <img
+            src="images/bella2.jpg"
+            alt="Bella">
+
+        <div class="photo-text">
+
+            كانت أول مرة أشوفك فيها
+            وأول صورة بينا
+            وبداية كل حاجة بينا.
+
+        </div>
+
+    </div>
+
+
+    <div class="photo-card">
+
+        <img
+            src="images/bella3.jpg"
+            alt="Bella">
+
+        <div class="photo-text">
+
+            كانت أجمل خروجة بينا
+            وكنت مرتاح أوي معاكي
+            كأني لاقيت روحي بجد ❤️
+
+        </div>
+
+    </div>
+
+
+    <div class="photo-card">
+
+        <img
+            src="images/bella4.jpg"
+            alt="Bella">
+
+        <div class="photo-text">
+
+            هنا بقا أجمل وأحلى وأعظم
+            أيام حياتي.
+            وقت مليان لعب وهزار وكلام
+            وأكل وكل حاجة.
+            بحب كل تفصيلة فيه بجد 🤎
+
+        </div>
+
+    </div>
+
+
+    <div class="photo-card">
+
+        <img
+            src="images/bella5.jpg"
+            alt="Bella">
+
+        <div class="photo-text">
+
+            آخر مرة شوفتك فيها...
+            اليوم ده وحشني جدًا،
+            وضحكك وهزارك وكل حاجة
+            كنتي بتجننيني فيها والله 🤎
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     VIDEO
+===================================================== -->
+
+<section class="video-section">
+
+    <h2>
+        🎥 لحظاتنا
+    </h2>
+
+    <h3 style="margin-top:15px;">
+
+        حاجات نفسي أفضل فاكرها معاكي.
+        أحلى أوقات حياتي معاكي ❤️
+
+    </h3>
+
+    <p>
+
+        اقفلي أغنية إليسا لو لسه شغالة
+        ورجعيها بعد الفيديو.
+
+    </p>
+
+
+    <div class="video-card">
+
+        <video
+            controls
+            poster="images/video-cover.jpg">
+
+            <source
+                src="videos/video1.mp4"
+                type="video/mp4">
+
+            المتصفح لا يدعم تشغيل الفيديو.
+
+        </video>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     LETTER
+===================================================== -->
+
+<section class="letter">
+
+    <div class="letter-card">
+
+        <div class="letter-heart">
+            💌
+        </div>
+
+
+        <h2>
+            عايز أقولك حاجة...
+        </h2>
+
+
+        <p>
+
+            ❤️ إان دا اول عيد ميلاد ليكي مع
+ بعض ولازم يبقي مميز عندي اقسم بالله ي بنتي انا بموت فيكي و بعشقك... اتمني اكون فرحتك بحاجه بسيطة دي اه متعبه بس عيوني ليكي❤️
+        </p>
+
+
+        <p>
+
+            كل سنة وإنتي طيبة يا نور عيني،
+            يا أجمل واحدة في الكون كله.
+            يارب عيد ميلادك دا يبقى مميز
+             ونبقى مع بعض  نفسي ندخل عيد ميلادك دا واحنا مع بعض و بنحب بعض بس مره دي تبقي انتي اللي بتحبيني اكتر مني وااله بحبك اوي ي نور عيني❤️
+
+        </p>
+
+
+        <p>
+
+            ذكرياتنا حلوة حتى لو إحنا مش
+            في حياة بعض كتير زي ما قولتيلي،
+            بس يوم معاكي بسنة. اتمني افضل اعيش حياتي معاكي 
+            و اقرفك و ادلعك و تحبيني انا بحب حبك ليا اوي ي بيلا
+            أتمنى كل حاجة تعجبك.و اكون فعلا قدرت اعمل حاجه مميزه عن اي حد ويارب اشوفك هعمل اكتر و اكتر عشان انتي تستهلي ي نور عيني
+            و علي فكرا مش بمزاجك تسبيني انا سايبك تاخدي بريك بس هترجعي هطلع عينك معلومه هطلع عينك حب و احضان و كل حاجه و اقولك بلاش تبعدي تاني❤️
+            بحبك يا بيلا ❤️
+
+        </p>
+
+
+        <p>
+            بحبك يا بلبولة ❤️
+        </p>
+
+
+        <p class="signature">
+            بحبك يا Bella ❤️
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     BIRTHDAY
+===================================================== -->
+
+<section class="birthday">
+
+    <div class="birthday-content">
+
+        <div class="cake">
+            🎂
+        </div>
+
+
+        <p>
+            09 • 09 • 2026
+        </p>
+
+
+        <h2>
+                
+            كل سنة وإنتي طيبة
+
+            <br>
+
+            يا BELLA ❤️
+              بحبكككك🩷
+        </h2>
+
+
+        <div class="birthday-line"></div>
+
+
+        <p class="birthday-message">
+
+            النهارده مش يوم عادي...
+
+            <br>
+
+            النهارده يوم ميلاد أجمل واحدة
+            شافتها عيني.و حياتي و عمري بحبك 🩷
+
+        </p>
+
+
+        <!-- FINAL COUNTDOWN -->
+
+        <div
+            class="final-countdown"
+            id="finalBirthdayCounter">
+
+            <div class="final-time-box">
+
+                <strong id="finalDays">
+                    00
+                </strong>
+
+                <span>
+                    يوم
+                </span>
+
+            </div>
+
+
+            <div class="final-time-box">
+
+                <strong id="finalHours">
+                    00
+                </strong>
+
+                <span>
+                    ساعة
+                </span>
+
+            </div>
+
+
+            <div class="final-time-box">
+
+                <strong id="finalMinutes">
+                    00
+                </strong>
+
+                <span>
+                    دقيقة
+                </span>
+
+            </div>
+
+
+            <div class="final-time-box">
+
+                <strong id="finalSeconds">
+                    00
+                </strong>
+
+                <span>
+                    ثانية
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <p>
+
+            قيمي كل دا ليا بقا
+            أو رني عليا بعد ما تشوفي ❤️
+
+        </p>
+
+
+        <p>
+
+            واضح إني بتلكك عشان تكلميني 😂
+            بحبك أوي والله
+
+        </p>
+
+
+        <div class="colors">
+
+            🤍 🩵 🩷 💜 🤎 💛
+
+        </div>
+
+    </div>
+
+</section>
+
+
+</main>
+
+</div>
+
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script>
+
+
+/* =====================================================
+   PASSWORD
+===================================================== */
+
+function checkPassword() {
+
+    const password =
+        document
+        .getElementById("passwordInput")
+        .value;
+
+    const message =
+        document
+        .getElementById("passwordMessage");
+
+
+    if (password === "11:11") {
+
+        message.innerHTML =
+            "صح ❤️ استني لحظة...";
+
+        message.style.color =
+            "#b85c70";
+
+
+        setTimeout(function() {
+
+            document
+                .getElementById("passwordPage")
+                .style.display = "none";
+
+
+            document
+                .getElementById("mainPage")
+                .style.display = "block";
+
+
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+
+
+        }, 1000);
+
+
+    } else {
+
+        message.innerHTML =
+            "غلط 😂❤️ جربي تاني";
+
+        message.style.color =
+            "#d15b6e";
+
+    }
+
+}
+
+
+/* ENTER */
+
+document
+    .getElementById("passwordInput")
+    .addEventListener(
+        "keydown",
+        function(event) {
+
+            if (event.key === "Enter") {
+
+                checkPassword();
+
+            }
+
+        }
+    );
+
+
+
+/* =====================================================
+   LOVE COUNTER
+   20 / 03 / 2026
+===================================================== */
+
+const loveStart =
+    new Date(
+        "March 20, 2026 00:00:00"
+    ).getTime();
+
+
+function updateLoveCounter() {
+
+    const now =
+        new Date().getTime();
+
+
+    let distance =
+        now - loveStart;
+
+
+    if (distance < 0) {
+
+        distance = 0;
+
+    }
+
+
+    const days =
+        Math.floor(
+            distance /
+            (1000 * 60 * 60 * 24)
+        );
+
+
+    const hours =
+        Math.floor(
+            (
+                distance %
+                (1000 * 60 * 60 * 24)
+            )
+            /
+            (1000 * 60 * 60)
+        );
+
+
+    const minutes =
+        Math.floor(
+            (
+                distance %
+                (1000 * 60 * 60)
+            )
+            /
+            (1000 * 60)
+        );
+
+
+    const seconds =
+        Math.floor(
+            (
+                distance %
+                (1000 * 60)
+            )
+            /
+            1000
+        );
+
+
+    document
+        .getElementById("loveDays")
+        .innerText = days;
+
+
+    document
+        .getElementById("loveHours")
+        .innerText =
+        String(hours)
+        .padStart(2,"0");
+
+
+    document
+        .getElementById("loveMinutes")
+        .innerText =
+        String(minutes)
+        .padStart(2,"0");
+
+
+    document
+        .getElementById("loveSeconds")
+        .innerText =
+        String(seconds)
+        .padStart(2,"0");
+
+}
+
+
+updateLoveCounter();
+
+setInterval(
+    updateLoveCounter,
+    1000
+);
+
+
+
+/* =====================================================
+   BIRTHDAY COUNTER
+   09 / 09 / 2026
+===================================================== */
+
+const birthdayDate =
+    new Date(
+        "September 9, 2026 00:00:00"
+    ).getTime();
+
+
+
+function calculateBirthday() {
+
+    const now =
+        new Date().getTime();
+
+
+    const distance =
+        birthdayDate - now;
+
+
+    if (distance <= 0) {
+
+        return null;
+
+    }
+
+
+    const days =
+        Math.floor(
+            distance /
+            (1000 * 60 * 60 * 24)
+        );
+
+
+    const hours =
+        Math.floor(
+            (
+                distance %
+                (1000 * 60 * 60 * 24)
+            )
+            /
+            (1000 * 60 * 60)
+        );
+
+
+    const minutes =
+        Math.floor(
+            (
+                distance %
+                (1000 * 60 * 60)
+            )
+            /
+            (1000 * 60)
+        );
+
+
+    const seconds =
+        Math.floor(
+            (
+                distance %
+                (1000 * 60)
+            )
+            /
+            1000
+        );
+
+
+    return {
+        days,
+        hours,
+        minutes,
+        seconds
+    };
+
+}
+
+
+
+function updateBirthdayCounters() {
+
+    const result =
+        calculateBirthday();
+
+
+    if (!result) {
+
+
+        document
+            .getElementById(
+                "passwordBirthdayCounter"
+            )
+            .style.display = "none";
+
+
+        document
+            .getElementById(
+                "passwordBirthdayFinished"
+            )
+            .style.display = "block";
+
+
+        document
+            .getElementById(
+                "finalBirthdayCounter"
+            )
+            .style.display = "none";
+
+
+        return;
+
+    }
+
+
+    /* PAGE PASSWORD */
+
+    document
+        .getElementById(
+            "passwordBirthdayDays"
+        )
+        .innerText =
+        String(result.days)
+        .padStart(2,"0");
+
+
+    document
+        .getElementById(
+            "passwordBirthdayHours"
+        )
+        .innerText =
+        String(result.hours)
+        .padStart(2,"0");
+
+
+    document
+        .getElementById(
+            "passwordBirthdayMinutes"
+        )
+        .innerText =
+        String(result.minutes)
+        .padStart(2,"0");
+
+
+    document
+        .getElementById(
+            "passwordBirthdaySeconds"
+        )
+        .innerText =
+        String(result.seconds)
+        .padStart(2,"0");
+
+
+    /* PAGE BIRTHDAY */
+
+    document
+        .getElementById("finalDays")
+        .innerText =
+        String(result.days)
+        .padStart(2,"0");
+
+
+    document
+        .getElementById("finalHours")
+        .innerText =
+        String(result.hours)
+        .padStart(2,"0");
+
+
+    document
+        .getElementById("finalMinutes")
+        .innerText =
+        String(result.minutes)
+        .padStart(2,"0");
+
+
+    document
+        .getElementById("finalSeconds")
+        .innerText =
+        String(result.seconds)
+        .padStart(2,"0");
+
+}
+
+
+updateBirthdayCounters();
+
+setInterval(
+    updateBirthdayCounters,
+    1000
+);
+
+
+</script>
+
+</body>
+
+</html>
